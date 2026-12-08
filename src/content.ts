@@ -89,10 +89,10 @@ export const pages: any[] = [
  { t: "note", x: "Data quality and reliable labels bound model quality: noisy or inconsistent labels cap achievable performance." }]},
 { id: "team", title: "Team & Responsibilities", blocks: [
  { t: "h", x: "SOC / Cybersecurity (3 members)" },
- { t: "cards", x: [["[Member name 1]", "[Edit role]"], ["[Member name 2]", "[Edit role]"], ["[Member name 3]", "[Edit role]"]] },
+ { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibrhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
  { t: "ul", x: ["Infrastructure and monitoring", "Wazuh configuration", "Endpoint onboarding", "Security event generation", "Alert investigation", "Dataset preparation and validation", "Response integration support"] },
  { t: "h", x: "AI / Data Analysis (3 members)" },
- { t: "cards", x: [["[Member name 4]", "[Edit role]"], ["[Member name 5]", "[Edit role]"], ["[Member name 6]", "[Edit role]"]] },
+ { t: "cards", x: [["Mahmoud Amr Mohamed", "AI / Data Analysis"], ["Mohamed Rezk Ali", "AI / Data Analysis"], ["Mohamed Ashraf", "AI / Data Analysis"]] },
  { t: "ul", x: ["Dataset exploration", "Data preprocessing", "Feature engineering", "Model selection", "Training and evaluation", "Inference pipeline", "AI integration"] },
  { t: "h", x: "Team Interaction" }, { t: "mermaid", x: TEAM }]},
 { id: "roadmap", title: "Development Roadmap", blocks: [
@@ -126,6 +126,17 @@ export const pages: any[] = [
  { t: "table", m: true, h: ["Capability", "Splunk ES", "Sentinel", "Google SecOps", "Wazuh"], r: [
  ["Security monitoring", "A", "A", "A", "A"], ["Log collection", "A", "A", "A", "A"], ["Alert generation", "A", "A", "A", "A"], ["AI-assisted triage", "P", "P", "P", "N"], ["Alert classification", "P", "P", "P", "N"], ["Risk prioritization", "A", "P", "P", "P"], ["Incident investigation", "A", "A", "A", "P"], ["Automated response", "P", "A", "A", "P"], ["Customization", "A", "A", "P", "A"], ["Deployment flexibility", "A", "P", "P", "A"], ["Licensing model", "Commercial", "Consumption", "Subscription", "Open source"]] },
  { t: "links", x: [["Splunk docs", "https://docs.splunk.com/"], ["Microsoft Sentinel docs", "https://learn.microsoft.com/azure/sentinel/"], ["Google SecOps docs", "https://cloud.google.com/chronicle/docs"], ["Wazuh docs", "https://documentation.wazuh.com/"]] },
+ { t: "h", x: "Pricing Reference & Cost Justification" },
+ { t: "note", x: "Indicative public figures gathered 2026-12-09. NOT quotes: enterprise prices depend on region, volume, edition and negotiation. Figures marked (3rd-party) come from review/reseller sites, not the vendor. Verify on the official pages before presenting." },
+ { t: "table", h: ["Platform", "Pricing model", "Indicative public figure", "Source / confidence"], r: [
+ ["Microsoft Sentinel", "Per GB ingested (pay-as-you-go) or daily commitment tiers; Azure Monitor/Log Analytics and Logic Apps are billed separately", "Pay-as-you-go about $2.46/GB; 100 GB/day tier $123/day (about $3,700/month, about $45,000/year); 500 GB/day tier $492/day", "G2 listing of Microsoft prices (3rd-party); official calculator: azure.microsoft.com/pricing/details/microsoft-sentinel"],
+ ["Splunk Enterprise Security", "Ingest (GB/day), workload (SVC) or activity-based; ES is an add-on to Splunk Enterprise/Cloud; price by sales quote only", "No official list price. Third-party estimates: Splunk Cloud base platform about $80,000/year at 100 GB/day, with ES on top at roughly 1.5-2x the base rate", "Official: contact sales. Estimates (3rd-party): Security Boulevard, Vendr. Low confidence"],
+ ["Google Security Operations", "Ingestion-based packages (Standard, Enterprise, Enterprise Plus); official page says contact sales", "A UK G-Cloud reseller listing (Jan 2026) shows $1.95, $2.40 and $4.60 per GB per annum for Standard, Enterprise, Enterprise Plus", "Reseller document (3rd-party); confirm unit and volume terms with Google. Low-medium confidence"],
+ ["Wazuh (open source, self-hosted)", "Software is free; you pay for infrastructure and staff time", "$0 license; cost is VMs and team effort. Our lab runs on existing VMware VMs", "Official: wazuh.com"],
+ ["Wazuh Cloud (optional)", "Monthly plan by number of active agents", "From $571/month (up to 100 agents), $923/month (250), $1,467/month (500)", "Official: wazuh.com/cloud (as of research date)"]] },
+ { t: "p", x: "Arithmetic from the listed figures only: a 100 GB/day Sentinel commitment tier is about $123 x 365 = about $45,000 per year before Azure Monitor and automation charges, while Wazuh Cloud Small is about $571 x 12 = about $6,900 per year, and self-hosted Wazuh has no license fee." },
+ { t: "note", x: "How we use this: pricing explains why independent, low-cost experimentation is attractive for a university lab, but it is NOT our main justification (see sections C and D). Real SOC costs also include analyst time, integration and maintenance, which we have not measured." },
+ { t: "links", x: [["Microsoft Sentinel pricing (official)", "https://azure.microsoft.com/pricing/details/azure-sentinel"], ["Splunk pricing (official)", "https://www.splunk.com/en_us/products/pricing.html"], ["Google SecOps pricing (official)", "https://cloud.google.com/security/products/security-operations"], ["Wazuh Cloud pricing (official)", "https://wazuh.com/cloud/"]] },
  { t: "h", x: "C. Why Are We Building This Project?" },
  { t: "ul", x: ["Academic research and practical implementation.", "Understanding the complete SOC workflow.", "Building a customizable AI/ML triage pipeline.", "Exploring independent Wazuh + AI/ML integration.", "Evaluating model performance with measurable metrics.", "Investigating AI-assisted decisions vs controlled response automation.", "Studying rule-based monitoring vs AI-assisted prioritization trade-offs.", "Creating an extensible experimental framework."] },
  { t: "note", x: "Our goal is not to outperform mature enterprise platforms; it is to design, implement, test and evaluate a focused system with a defined scope. Justification does not rely on pricing." },
