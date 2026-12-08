@@ -1,7 +1,7 @@
 // ALL documentation content lives here. Edit text freely; the UI renders it automatically.
 // Block types: p, ul, note, h (collapsible heading), cards (s:true => editable status), steps, table (m:true => A/P/N/S badges), code, mermaid, links, ph (screenshot placeholder), hero
 export const ST = ["Not Started", "In Progress", "Implemented", "Tested"];
-export const META = { title: "AI-Powered SOC Triage and Automated Response System", subtitle: "Integrating Security Monitoring, Intelligent Triage, and Controlled Automated Response.", version: "v0.1 (draft)", repo: "https://github.com/YOUR-ORG/YOUR-REPO" };
+export const META = { title: "AI-Powered SOC Triage and Automated Response System", subtitle: "Integrating Security Monitoring, Intelligent Triage, and Controlled Automated Response.", version: "v0.1 (draft)", repo: "https://github.com/mahmoud980147/soc-docs" };
 const mm = (a: string[]) => a.join("\n");
 const ARCH = mm(["flowchart TB",
 "subgraph L1[1 · Endpoint Layer]"," U[Ubuntu 24.04]"," W[Windows 10]","end",
@@ -89,7 +89,7 @@ export const pages: any[] = [
  { t: "note", x: "Data quality and reliable labels bound model quality: noisy or inconsistent labels cap achievable performance." }]},
 { id: "team", title: "Team & Responsibilities", blocks: [
  { t: "h", x: "SOC / Cybersecurity (3 members)" },
- { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibarhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
+ { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibrhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
  { t: "ul", x: ["Infrastructure and monitoring", "Wazuh configuration", "Endpoint onboarding", "Security event generation", "Alert investigation", "Dataset preparation and validation", "Response integration support"] },
  { t: "h", x: "AI / Data Analysis (3 members)" },
  { t: "cards", x: [["Mahmoud Amr Mohamed", "AI / Data Analysis"], ["Mohamed Rezk Ali", "AI / Data Analysis"], ["Mohamed Ashraf", "AI / Data Analysis"]] },
