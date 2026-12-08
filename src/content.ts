@@ -14,7 +14,6 @@ const ARCH = mm(["flowchart TB",
 const FLOW = mm(["flowchart LR","A[Wazuh Alert] --> B[Data Extraction] --> C[Preprocessing] --> D[AI/ML Analysis] --> E[Classification] --> F[Risk Prioritization] --> G[SOC Decision] --> H[Controlled Response] --> I[Verification]"]);
 const TEAM = mm(["flowchart LR","S[SOC Team] -->|Labeled structured datasets + data dictionary| A[AI Team]","A -->|Model outputs: class, risk score, confidence| S","S -->|Feedback: false positives, new scenarios| A"]);
 const PIPE = mm(["flowchart LR","I[Input: alerts JSONL] --> P[Preprocessing] --> F[Feature Extraction] --> M[Model Inference] --> C[Classification / Prioritization] --> O[Structured Output]"]);
-const T = (id: string, name: string, cat: string, purpose: string) => [name, cat + " — " + purpose];
 
 export const pages: any[] = [
 { id: "overview", title: "Overview", blocks: [{ t: "hero" },
@@ -89,7 +88,7 @@ export const pages: any[] = [
  { t: "note", x: "Data quality and reliable labels bound model quality: noisy or inconsistent labels cap achievable performance." }]},
 { id: "team", title: "Team & Responsibilities", blocks: [
  { t: "h", x: "SOC / Cybersecurity (3 members)" },
- { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibrhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
+ { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibarhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
  { t: "ul", x: ["Infrastructure and monitoring", "Wazuh configuration", "Endpoint onboarding", "Security event generation", "Alert investigation", "Dataset preparation and validation", "Response integration support"] },
  { t: "h", x: "AI / Data Analysis (3 members)" },
  { t: "cards", x: [["Mahmoud Amr Mohamed", "AI / Data Analysis"], ["Mohamed Rezk Ali", "AI / Data Analysis"], ["Mohamed Ashraf", "AI / Data Analysis"]] },
@@ -131,22 +130,4 @@ export const pages: any[] = [
  { t: "table", h: ["Platform", "Pricing model", "Indicative public figure", "Source / confidence"], r: [
  ["Microsoft Sentinel", "Per GB ingested (pay-as-you-go) or daily commitment tiers; Azure Monitor/Log Analytics and Logic Apps are billed separately", "Pay-as-you-go about $2.46/GB; 100 GB/day tier $123/day (about $3,700/month, about $45,000/year); 500 GB/day tier $492/day", "G2 listing of Microsoft prices (3rd-party); official calculator: azure.microsoft.com/pricing/details/microsoft-sentinel"],
  ["Splunk Enterprise Security", "Ingest (GB/day), workload (SVC) or activity-based; ES is an add-on to Splunk Enterprise/Cloud; price by sales quote only", "No official list price. Third-party estimates: Splunk Cloud base platform about $80,000/year at 100 GB/day, with ES on top at roughly 1.5-2x the base rate", "Official: contact sales. Estimates (3rd-party): Security Boulevard, Vendr. Low confidence"],
- ["Google Security Operations", "Ingestion-based packages (Standard, Enterprise, Enterprise Plus); official page says contact sales", "A UK G-Cloud reseller listing (Jan 2026) shows $1.95, $2.40 and $4.60 per GB per annum for Standard, Enterprise, Enterprise Plus", "Reseller document (3rd-party); confirm unit and volume terms with Google. Low-medium confidence"],
- ["Wazuh (open source, self-hosted)", "Software is free; you pay for infrastructure and staff time", "$0 license; cost is VMs and team effort. Our lab runs on existing VMware VMs", "Official: wazuh.com"],
- ["Wazuh Cloud (optional)", "Monthly plan by number of active agents", "From $571/month (up to 100 agents), $923/month (250), $1,467/month (500)", "Official: wazuh.com/cloud (as of research date)"]] },
- { t: "p", x: "Arithmetic from the listed figures only: a 100 GB/day Sentinel commitment tier is about $123 x 365 = about $45,000 per year before Azure Monitor and automation charges, while Wazuh Cloud Small is about $571 x 12 = about $6,900 per year, and self-hosted Wazuh has no license fee." },
- { t: "note", x: "How we use this: pricing explains why independent, low-cost experimentation is attractive for a university lab, but it is NOT our main justification (see sections C and D). Real SOC costs also include analyst time, integration and maintenance, which we have not measured." },
- { t: "links", x: [["Microsoft Sentinel pricing (official)", "https://azure.microsoft.com/pricing/details/azure-sentinel"], ["Splunk pricing (official)", "https://www.splunk.com/en_us/products/pricing.html"], ["Google SecOps pricing (official)", "https://cloud.google.com/security/products/security-operations"], ["Wazuh Cloud pricing (official)", "https://wazuh.com/cloud/"]] },
- { t: "h", x: "C. Why Are We Building This Project?" },
- { t: "ul", x: ["Academic research and practical implementation.", "Understanding the complete SOC workflow.", "Building a customizable AI/ML triage pipeline.", "Exploring independent Wazuh + AI/ML integration.", "Evaluating model performance with measurable metrics.", "Investigating AI-assisted decisions vs controlled response automation.", "Studying rule-based monitoring vs AI-assisted prioritization trade-offs.", "Creating an extensible experimental framework."] },
- { t: "note", x: "Our goal is not to outperform mature enterprise platforms; it is to design, implement, test and evaluate a focused system with a defined scope. Justification does not rely on pricing." },
- { t: "h", x: "D. What Makes Our Approach Worth Studying?" },
- { t: "p", x: "Proposed contribution: an experimentally evaluated integration of traditional Wazuh-based monitoring with an independent AI/ML-assisted alert triage pipeline and a controlled automated response mechanism." },
- { t: "mermaid", x: FLOW },
- { t: "p", x: "To validate it we must implement the pipeline end to end, run the test scenarios, and report measured metrics. Originality and superiority are NOT claimed without such evidence." },
- { t: "h", x: "E. Traditional SOC vs Proposed AI-Assisted SOC" },
- { t: "table", h: ["Traditional", "Proposed"], r: [["Alert generation", "Alert generation"], ["Manual review", "Structured data extraction"], ["Investigation", "AI-assisted classification"], ["Prioritization", "Risk prioritization"], ["Manual response", "Analyst review (human oversight)"], ["—", "Controlled response automation (approval for sensitive actions)"]] },
- { t: "h", x: "F. What Our System Does NOT Aim to Replace" },
- { t: "ul", x: ["Experienced SOC analysts.", "Enterprise-grade SIEM platforms in every environment.", "AI output may be incorrect; false positives and negatives remain possible.", "Automated response must be controlled and auditable.", "Effectiveness must be demonstrated through testing."] }]},
-{ id: "references", title: "References", blocks: [{ t: "links", x: [["Wazuh documentation", "https://documentation.wazuh.com/"], ["Ubuntu documentation", "https://documentation.ubuntu.com/"], ["Python documentation", "https://docs.python.org/3/"], ["scikit-learn documentation", "https://scikit-learn.org/stable/"], ["Mermaid documentation", "https://mermaid.js.org/"], ["Splunk documentation", "https://docs.splunk.com/"], ["Microsoft Sentinel documentation", "https://learn.microsoft.com/azure/sentinel/"], ["Google SecOps documentation", "https://cloud.google.com/chronicle/docs"]] }]}
-];
+ ["Google Security Operations", "Ingestion-based packages (Standard, Enterprise, Enterprise Plus); official page says contact sales", "A UK G-Cloud reseller listing (Jan 2026) shows $1.95, $2.40 and $4.60 per GB per annum for Standard, Enterprise, Enterprise Plus",
