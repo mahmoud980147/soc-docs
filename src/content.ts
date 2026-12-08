@@ -89,7 +89,7 @@ export const pages: any[] = [
  { t: "note", x: "Data quality and reliable labels bound model quality: noisy or inconsistent labels cap achievable performance." }]},
 { id: "team", title: "Team & Responsibilities", blocks: [
  { t: "h", x: "SOC / Cybersecurity (3 members)" },
- { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibrhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
+ { t: "cards", x: [["Mahmoud Mubarak Ali", "SOC / Cybersecurity"], ["Basem Ayman Ibarhim", "SOC / Cybersecurity"], ["Omar Mohamed Mostafa", "SOC / Cybersecurity"]] },
  { t: "ul", x: ["Infrastructure and monitoring", "Wazuh configuration", "Endpoint onboarding", "Security event generation", "Alert investigation", "Dataset preparation and validation", "Response integration support"] },
  { t: "h", x: "AI / Data Analysis (3 members)" },
  { t: "cards", x: [["Mahmoud Amr Mohamed", "AI / Data Analysis"], ["Mohamed Rezk Ali", "AI / Data Analysis"], ["Mohamed Ashraf", "AI / Data Analysis"]] },
